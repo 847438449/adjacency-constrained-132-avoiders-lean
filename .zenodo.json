@@ -1,0 +1,9 @@
+{
+  "title": "Strict component dominance for adjacency-constrained 132-avoiding permutations: Lean and exact certificates",
+  "creators": [{"name": "Sun, Xiangze"}],
+  "version": "v1.0.0",
+  "upload_type": "software",
+  "license": "apache-2.0",
+  "description": "Lean 4 formalization and exact rational certificates for the uniform component comparison for m >= 5. Includes 132 research modules, FinalAudit.lean, 95 certificates and a separate exact check for m = 4. Original contributions are Apache-2.0; four reused Perron modules are MIT-licensed and their original notices are retained.",
+  "keywords": ["permutation patterns", "Lean", "Mathlib", "exact certificates", "combinatorics"]
+}

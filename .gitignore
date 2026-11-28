@@ -1,0 +1,10 @@
+.lake/
+*.olean*
+*.ilean
+*.trace
+*.ir
+*.c.o
+*.log
+__pycache__/
+formal/verified_build/
+formal/final-verification.json

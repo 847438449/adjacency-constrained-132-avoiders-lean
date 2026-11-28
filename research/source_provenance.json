@@ -1,0 +1,22 @@
+{
+  "original": {
+    "url": "https://arxiv.org/html/2605.23519v1",
+    "version": "v1",
+    "arxiv_id": "2605.23519",
+    "title": "Finite-state enumeration of adjacency-constrained 132-avoiding permutations",
+    "authors": [
+      "Teruki Mayama",
+      "Dai Akita"
+    ],
+    "arxiv_version_date": "2026-05-22",
+    "downloaded_html_sha256": "7f24007bf13df35b6481e47de1805b747eb61015a98fd9536a96d679b6e4db85",
+    "read_scope": "entire paper including references",
+    "characters_extracted": 93426
+  },
+  "retrieval_date_jst": "2026-11-27",
+  "prior_repositories": [
+    "https://github.com/crabsatellite/bounded-gap-growth",
+    "https://github.com/VladimirReshetnikov/ProveIt/tree/main/SetTheory/Cardinals/docs/reports/enumerative-combinatorics/adjacency-bounded-132-avoiders"
+  ],
+  "novelty_scope": "No prior complete same-m unweighted P3 proof or counterexample found in checked sources; not an exhaustive global priority guarantee."
+}
