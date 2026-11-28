@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific software DOI. Cite the companion author preprint for the mathematical exposition."
+type: software
+title: "Strict component dominance for adjacency-constrained 132-avoiding permutations: Lean and exact certificates"
+authors:
+  - family-names: Sun
+    given-names: Xiangze
+version: "1.0.0"
+date-released: "2026-11-28"
+doi: "10.5281/zenodo.24621781"
+repository-code: "https://github.com/847438449/adjacency-constrained-132-avoiders-lean"
+url: "https://zenodo.org/records/24621781"
+license: Apache-2.0
+references:
+  - type: report
+    title: "Strict component dominance for adjacency-constrained 132-avoiding permutations"
+    authors:
+      - family-names: Sun
+        given-names: Xiangze
+    year: 2026
+    doi: "10.5281/zenodo.24621866"
+    url: "https://zenodo.org/records/24621866"
+    notes: "Companion author preprint."

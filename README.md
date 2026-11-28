@@ -37,3 +37,15 @@ The [historical summary](verification/lean-historical.json) records the source h
 ## License
 
 Original material uses [Apache License 2.0](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for the preserved MIT and Mathlib terms.
+
+## Citation
+
+Cite the frozen software release `v1.0.0` using its version DOI,
+[10.5281/zenodo.24621781](https://doi.org/10.5281/zenodo.24621781).
+The associated author preprint has a separate DOI,
+[10.5281/zenodo.24621866](https://doi.org/10.5281/zenodo.24621866).
+
+The release tag identifies commit `64be51fe7da5488c22925d7764a418bbd4b309d7`.
+See [CITATION.cff](CITATION.cff) for machine-readable metadata and
+[the frozen Release](https://github.com/847438449/adjacency-constrained-132-avoiders-lean/releases/tag/v1.0.0)
+for the archived software files.
